@@ -4,6 +4,9 @@ An open collection of AI skills and AI agents designed to accelerate productivit
 
 Released under the [MIT License](./LICENSE).
 
+For platform setup, see [Using agents and skills with VS Code Copilot and
+Claude Code](./AI%20Accelerators/using-agents-and-skills.md).
+
 ### Agents
 
 <table border="1" bordercolor="#555">
@@ -21,6 +24,12 @@ Released under the [MIT License](./LICENSE).
       <td>Brainstorming Partner</td>
       <td>Turns rough prompts into structured, collaborative ideation with varied ideas, constructive critique, and useful next steps.</td>
       <td><code>AI Accelerators/brainstorming-partner/agent.md</code></td>
+    </tr>
+    <tr>
+      <td>Agent</td>
+      <td>PBI Developer Associate</td>
+      <td>Turns business requests into build-ready Power BI feature specs.</td>
+      <td><code>AI Accelerators/pbi-developer-associate/agent.md</code></td>
     </tr>
   </tbody>
 </table>
