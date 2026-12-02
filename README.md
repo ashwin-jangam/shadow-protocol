@@ -4,8 +4,18 @@ An open collection of AI skills and AI agents designed to accelerate productivit
 
 Released under the [MIT License](./LICENSE).
 
-For platform setup, see [Using agents and skills with VS Code Copilot and
-Claude Code](./AI%20Accelerators/using-agents-and-skills.md).
+### Platform availability
+
+- **PBI Developer Associate:** Available as a VS Code GitHub Copilot custom
+  agent at `.github/agents/pbi-developer-associate.agent.md` and a Claude Code
+  subagent at `.claude/agents/pbi-developer-associate.md`. Both use the shared
+  instructions in `AI Accelerators/pbi-developer-associate/agent.md`. They
+  provide read/search tools only; no live Power BI integration is included.
+- **Brainstorming Partner:** The instructions in
+  `AI Accelerators/brainstorming-partner/agent.md` are a conversation-only
+  prompt. No host-specific agent entry is included; load the instructions
+  manually in an assistant that supports custom instructions. Host setup and
+  compatibility are not verified here.
 
 ### Agents
 
@@ -22,7 +32,7 @@ Claude Code](./AI%20Accelerators/using-agents-and-skills.md).
     <tr>
       <td>Agent</td>
       <td>Brainstorming Partner</td>
-      <td>Turns rough prompts into structured, collaborative ideation with varied ideas, constructive critique, and useful next steps.</td>
+      <td>Turns rough prompts into distinct ideas, constructive critique, comparisons, and useful next steps.</td>
       <td><code>AI Accelerators/brainstorming-partner/agent.md</code></td>
     </tr>
     <tr>
